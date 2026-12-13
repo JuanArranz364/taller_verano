@@ -12,4 +12,9 @@ print("Hoy es:", fecha_hora)
 print("Esto se está poniendo más que interesante!!!!")
 
 # Agrego estas líneas para generar la desincronización.
+
+print("Tuve que agregar esto para que salte la situación de merge")sincronización.
+
 print("Tuve que agregar esto para que salte la situación de merge")
+
+print("Probando el conflicto desde mi compu")
