@@ -5,3 +5,5 @@ elemento = 3
 indice = lista.index(elemento)
 resultado = lista[indice:]
 print("Lista desde el elemento:", resultado)
+
+# Martu: Genial!!
