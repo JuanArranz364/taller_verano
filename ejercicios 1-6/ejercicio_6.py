@@ -1,7 +1,9 @@
-# Dada una lista, imprimirla al rev‚s.
+# Dada una lista, imprimirla al revï¿½s.
 lista = [1, 2, 3, 4, 5]
 lista_invertida = lista[::-1]
-print("Lista al rev‚s ^(slicing^):", lista_invertida)
-# M‚todo incorporado de las listas: .reverse() modifica la lista original en el lugar
+print("Lista al revï¿½s ^(slicing^):", lista_invertida)
+# Mï¿½todo incorporado de las listas: .reverse() modifica la lista original en el lugar
 lista.reverse()
-print("Lista al rev‚s ^(.reverse^(^)^):", lista)
+print("Lista al revï¿½s ^(.reverse^(^)^):", lista)
+
+# Martu: Bien!!
