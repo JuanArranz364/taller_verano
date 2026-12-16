@@ -1,8 +1,7 @@
-#Dada una lista, imprimirla al revÃ©s.
-
+# Dada una lista, imprimirla al rev‚s.
 lista = [1, 2, 3, 4, 5]
-
 lista_invertida = lista[::-1]
-print("Lista al revÃ©s:", lista_invertida)
-
-# Martu: Muy bien!! Te invito a que investigues si python tiene algÃºn mÃ©todo incorporado para invertir listas directamente... :)
+print("Lista al rev‚s ^(slicing^):", lista_invertida)
+# M‚todo incorporado de las listas: .reverse() modifica la lista original en el lugar
+lista.reverse()
+print("Lista al rev‚s ^(.reverse^(^)^):", lista)
