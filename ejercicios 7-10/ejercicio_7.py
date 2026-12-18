@@ -5,3 +5,5 @@ if len(lista) > 1:
     lista.append(lista.pop(0))
 
 print("Lista resultante:", lista)
+
+# Martu: Excelente!!
