@@ -1,6 +1,6 @@
 #dada una cadena, armar una nueva poniendo primero los caracteres de posiciones pares y después los de posiciones impares
 
-texto = "ABCDEFG"
+texto = "ABCDEF"
 
 cifrada = texto[::2] + texto[1::2]
 
@@ -17,3 +17,4 @@ if len(pares_rec) > len(impares_rec):
 print("Cifrada:", cifrada)
 print("Original:", original)
 
+# Martu: Muy bien! Te falta parte del enunciado...

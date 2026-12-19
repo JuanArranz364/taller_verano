@@ -14,3 +14,5 @@ en_ambas = len(set_soccer & set_rescue)
 en_una_sola = len(set_soccer ^ set_rescue)
 
 print(f"{total} en total, {en_ambas} en ambas y {en_una_sola} en una sola")
+
+# Martu: Bien!!

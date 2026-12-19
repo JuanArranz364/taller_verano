@@ -21,3 +21,5 @@ for digito in reversed(texto_for):
         break
 
 print("Con for:", ceros_for)
+
+# Martu: Excelente!! :)

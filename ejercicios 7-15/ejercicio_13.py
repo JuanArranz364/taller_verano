@@ -9,3 +9,5 @@ centro_ok = len(set(centro)) == 3
 
 resultado = largo_ok and extremos_ok and centro_ok
 print(resultado)
+
+# Martu: Excelente!! Te falta parte del enunciado...
