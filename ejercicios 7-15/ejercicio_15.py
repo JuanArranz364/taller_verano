@@ -9,10 +9,10 @@ mapa = {
     (1, 1): "libre",
 }
 
-posicion = (0, 0)
+posición = (0, 0)
 desplazamiento = (1, 0)
 
-x, y = posicion
+x, y = posición
 dx, dy = desplazamiento
 destino = (x + dx, y + dy)
 
@@ -24,5 +24,17 @@ if destino in mapa:
 else:
     print("No pertenece a la zona explorada")
 
+
 # Martu: Bien, aunque te faltaría agregar si es posible desplazarse al punto de destino (post. cálculo del despl.)... TODO: Poner
 # el enunciado completo pliiiis :)
+
+#correccion
+
+dest_x, dest_y = destino
+distancia = abs(dest_x - x) + abs(dest_y - y)
+alcance_maximo = 10
+
+if distancia <= alcance_maximo:
+    print("Es posible desplazarse al punto de destino")
+else:
+    print("No es posible desplazarse al punto de destino")
