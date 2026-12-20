@@ -38,3 +38,5 @@ if distancia <= alcance_maximo:
     print("Es posible desplazarse al punto de destino")
 else:
     print("No es posible desplazarse al punto de destino")
+
+# Martu: Me refería a que si el destino tiene un obstáculo, no se podría desplazar allí, aunque esté dentro del alcance máximo... :)
