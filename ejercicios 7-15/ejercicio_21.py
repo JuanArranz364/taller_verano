@@ -17,16 +17,12 @@ for i in range(20):
         accion = "Avanzar"
     elif izq < 20 and der < 20:
         accion = "Retroceder"
-    elif izq >= 20 and der >= 20:
-        if der >= izq:
-            accion = "Girar a la derecha"
-        else:
-            accion = "Girar a la izquierda"
-    elif izq >= 20:
-        accion = "Girar a la izquierda"
-    else:
+    elif der >= izq:
         accion = "Girar a la derecha"
+    else:
+        accion = "Girar a la izquierda"
 
     print(i + 1, frontal, izq, der, "->", accion)
+
 
 # Martu: Bien!! Como TODO, te invito a que trates de simplificar las condiciones y evitar redundancias en los if-elif-else :)

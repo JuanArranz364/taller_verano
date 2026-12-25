@@ -4,8 +4,8 @@ mediciones = [100, 85, 70, 75, 50]
 diferencias = []
 
 for i in range(1, len(mediciones)):
-    diferencias.append(mediciones[i] - mediciones[1 - i])
+    diferencias.append(mediciones[i] - mediciones[i - 1])
 
-    print(mediciones)
+    print(diferencias)
 
 # Martu: La lógica está bien, pero deberías terminar imprimiendo la lista de diferencias, no las mediciones... :) (TODO)
