@@ -9,3 +9,5 @@ for palabra in palabras:
 print(conteo)
 
 # Martu: Excelente! Lo que sí, te recomendaría que pongas el print del diccionario fuera del for, para que no se imprima en cada iteración.
+
+# Martu: Genial!!

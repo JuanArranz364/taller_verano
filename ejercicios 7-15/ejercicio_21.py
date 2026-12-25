@@ -26,3 +26,5 @@ for i in range(20):
 
 
 # Martu: Bien!! Como TODO, te invito a que trates de simplificar las condiciones y evitar redundancias en los if-elif-else :)
+
+# Martu: Impecable :)
