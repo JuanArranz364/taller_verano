@@ -4,7 +4,7 @@
 #Forman un triángulo isósceles.
 #Forman un triángulo escaleno. Recordar que cada lado debe ser menor que la suma de los otros dos y mayor que cero.
 
-a, b, c = 5, 5, 5
+a, b, c = 10, 6, 5
 
 es_valido = (
     a > 0 and b > 0 and c > 0
@@ -21,3 +21,5 @@ elif a == b or a == c or b == c:
     print("Forman un triángulo isósceles")
 else:
     print("Forman un triángulo escaleno")
+
+# Martu: Excelente!!

@@ -4,7 +4,7 @@
 #Terminar cuando el número llegue a 1. Imprimir los valores obtenidos y la cantidad de operaciones realizadas.
 #Ejemplo para el número 6: 6 → 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1 Cantidad de operaciones: 8
 
-n = 6
+n = 10
 secuencia = [n]
 operaciones = 0
 
@@ -18,3 +18,5 @@ while n != 1:
 
 print(" -> ".join(str(x) for x in secuencia))
 print("Cantidad de operaciones:", operaciones)
+
+# Martu: Bien!!!

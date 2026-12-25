@@ -7,3 +7,5 @@ for i in range(1, len(mediciones)):
     diferencias.append(mediciones[i] - mediciones[1 - i])
 
     print(mediciones)
+
+# Martu: La lógica está bien, pero deberías terminar imprimiendo la lista de diferencias, no las mediciones... :) (TODO)

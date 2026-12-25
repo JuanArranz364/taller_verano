@@ -7,3 +7,5 @@ for palabra in palabras:
     longitudes[palabra] = len(palabra)
 
     print(longitudes)
+
+# Martu: Excelente! Lo que sí, te recomendaría que pongas el print del diccionario fuera del for, para que no se imprima en cada iteración.
