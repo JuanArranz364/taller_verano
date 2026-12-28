@@ -11,3 +11,5 @@ for i in range(0, len(cadena), 2):
     pares.append(par)
 
 print(pares)
+
+# Martu: Rehacer. La lógica está bien, pero recordá que tenés que resolver los ocho ejercicios usando funciones...

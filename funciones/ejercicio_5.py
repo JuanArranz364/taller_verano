@@ -10,3 +10,5 @@ for palabra in palabras:
 
 texto_final = " ".join(resultado)
 print(texto_final)
+
+# Martu: Rehacer. Recordá que tenés que resolver los ocho ejercicios usando funciones!

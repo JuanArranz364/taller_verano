@@ -9,3 +9,6 @@ if len(cadena) > 0:
         cadena = cadena + "."
 
 print(cadena)
+
+# Martu: Rehacer. Además de resolver el ejercicio usando funciones, tenés que manejar también casos en los que 
+# la cadena tenga varios puntos o espacios al final/comienzo.

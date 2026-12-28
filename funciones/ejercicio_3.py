@@ -2,7 +2,7 @@
 #Ejemplo: {4, 6, 12, 15, 22}, 9 → 6 (podría haber devuelto 12 también).
 
 numeros = {4, 6, 12, 15, 22}
-objetivo = 9
+objetivo = 100
 
 cercano = None
 menor_distancia = None
@@ -14,3 +14,5 @@ for num in numeros:
         cercano = num
 
 print(cercano)
+
+# Martu: Rehacer. Idem de los ejercicios anteriores!!!

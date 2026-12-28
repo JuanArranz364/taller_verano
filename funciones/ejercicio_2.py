@@ -11,3 +11,6 @@ for caracter in cadena:
         break
 
 print(cantidad)
+
+# Martu: Rehacer. Lo mismo que en el ejercicio anterior; la lógica está bien, pero recordá que tenés que 
+# resolver los ocho ejercicios usando funciones... :)

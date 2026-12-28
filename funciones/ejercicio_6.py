@@ -8,3 +8,5 @@ for caracter in texto:
         cantidad = cantidad + 1
 
 print(cantidad)
+
+# Martu: Rehacer. Recordá que tenés que resolver los ocho ejercicios usando funciones!
