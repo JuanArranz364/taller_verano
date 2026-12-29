@@ -2,13 +2,17 @@
 #Ejemplo: "Esto es ejemplo" → "otsE se olpmeje"
 
 cadena = "tengo un perro"
-palabras = cadena.split(" ")
-resultado = []
 
-for palabra in palabras:
-    resultado.append(palabra[::-1])
+def invertir_palabras(cadena):
+    palabras = cadena.split(" ")
+    resultado = []
 
-texto_final = " ".join(resultado)
-print(texto_final)
+    for palabra in palabras:
+        resultado.append(palabra[::-1])
+
+    texto_final = " ".join(resultado)
+    return texto_final
+
+print(invertir_palabras(cadena))
 
 # Martu: Rehacer. Recordá que tenés que resolver los ocho ejercicios usando funciones!

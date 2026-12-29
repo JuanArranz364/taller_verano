@@ -3,12 +3,23 @@
 
 cadena = "me gusta la robotica"
 
-if len(cadena) > 0:
-    cadena = cadena[0].upper() + cadena[1:]
-    if not cadena.endswith("."):
-        cadena = cadena + "."
+def formatear_oracion(cadena):
+    texto = cadena.strip()
+    if len(texto) == 0:
+        return ""
 
-print(cadena)
+    while texto.endswith("."):
+        texto = texto[:-1]
+
+    texto = texto.strip()
+    if len(texto) == 0:
+        return ""
+
+    texto = texto[0].upper() + texto[1:]
+    return texto + "."
+
+
+print(formatear_oracion(cadena))
 
 # Martu: Rehacer. Además de resolver el ejercicio usando funciones, tenés que manejar también casos en los que 
 # la cadena tenga varios puntos o espacios al final/comienzo.
