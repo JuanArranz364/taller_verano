@@ -19,3 +19,5 @@ print(buscar_segunda_aparicion(c1, c2))
 
 # Martu: Rehacer usando funciones! :)
 #otra vez pido disculpas por mi tardanza :)
+
+# Martu: Perfecto! No te preocupes :)

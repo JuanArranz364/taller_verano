@@ -14,3 +14,5 @@ print(contar_digitos(texto))
 
 
 # Martu: Rehacer. Recordá que tenés que resolver los ocho ejercicios usando funciones!
+
+# Martu: Perfecto!

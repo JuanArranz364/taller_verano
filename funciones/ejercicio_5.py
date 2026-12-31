@@ -16,3 +16,5 @@ def invertir_palabras(cadena):
 print(invertir_palabras(cadena))
 
 # Martu: Rehacer. Recordá que tenés que resolver los ocho ejercicios usando funciones!
+
+# Martu: Muy bien!

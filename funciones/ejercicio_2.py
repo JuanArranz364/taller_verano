@@ -17,3 +17,5 @@ print(contar_puntos_al_principio(cadena))
 
 # Martu: Rehacer. Lo mismo que en el ejercicio anterior; la lógica está bien, pero recordá que tenés que 
 # resolver los ocho ejercicios usando funciones... :)
+
+# Martu: :)

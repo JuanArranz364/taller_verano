@@ -21,3 +21,5 @@ print(mas_cercano(numeros, objetivo))
 
 
 # Martu: Rehacer. Idem de los ejercicios anteriores!!!
+
+# Martu: Bien!

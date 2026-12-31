@@ -22,3 +22,5 @@ print(dividir_en_pares_relleno_previo(cad))
 
 # Martu: Rehacer. La lógica está bien, pero recordá que tenés que resolver los ocho ejercicios usando funciones...
 #perdon por tardar ando con problmas familiares y no puedo ver el git aveces :)
+
+# Martu: Excelente!! No hay problema, cualquier problema que tengas, avisanos a mí o a Gonzalo... :)
