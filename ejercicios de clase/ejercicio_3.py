@@ -17,3 +17,5 @@ class Circulo:
 c1 = Circulo(5)
 print(c1.area())
 print(c1.perimetro())
+
+# Martu: Genial!

@@ -30,7 +30,7 @@ class RobotLucha:
 
 # prueba del enunciado
 r1 = RobotLucha(8)
-r2 = RobotLucha(6)
+r2 = RobotLucha(8)
 print(r1.fuerza) # 8
 print(r2.fuerza) # 6
 print(r1.luchar(r2)) # True
@@ -38,3 +38,5 @@ print(r1.fuerza) # 2
 print(r2.vivo) # False
 print(r1.vivo)
 print(r2.fuerza)
+
+# Martu: Muy bien! Como TODO, manejá los casos en los que ambos robots tienen la misma fuerza.

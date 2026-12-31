@@ -28,5 +28,7 @@ class Perro:
 perro1 = Perro("marron", "Toby", "mestizo")
 perro1.alimentar(2)
 print(perro1.hambre)
-perro1.alimentar(3)
+perro1.alimentar(31)
 print(perro1.hambre)
+
+# Martu: Muy bien!!
