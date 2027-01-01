@@ -43,3 +43,4 @@ print(r2.fuerza)          # 6
 
 # Martu: Muy bien! Como TODO, disminuí la fuerza del robot que recibe el método luchar en caso de que pierda.
 # ejercicio corregido, feliz año nuevo!!!
+# Gonzalo: Perfecto! Habría un pequeño detallito: en el método luchar, cuando un robot pierde, su fuerza se reduce a 0, no a un valor negativo. Pero como está muerto, mucho no importa ya... :)
